@@ -35,13 +35,13 @@ import {
 
 // Mapping custom icon PNG dari folder public/icons/
 const customIconMap: Record<string, string> = {
-  stars: "/icons/star.png",
-  diamonds: "/icons/diamond.png",
-  "secret-coins": "/icons/secret-coins.png",
-  "user-coins": "/icons/user-coins.png",
-  demons: "/icons/demon.png",
-  "creator-points": "/icons/creator-points.png",
-  moons: "/icons/moon.png",
+  stars: "/Icons/star.png",
+  diamonds: "/Icons/diamond.png",
+  "secret-coins": "/Icons/secret-coins.png",
+  "user-coins": "/Icons/user-coins.png",
+  demons: "/Icons/demon.png",
+  "creator-points": "/Icons/creator-points.png",
+  moons: "/Icons/moon.png",
 };
 
 // Fallback ikon Lucide untuk stat yang belum memakai gambar PNG
@@ -177,7 +177,7 @@ export default function GDStatsTrackerPage() {
               >
                 <div className="w-full h-full rounded-xl bg-slate-950 flex items-center justify-center p-1.5 border border-sky-400/40 overflow-hidden">
                   <img
-                    src="/icons/avatar.png"
+                    src="/Icons/avatar.png"
                     alt={`${playerProfile.username} Cube Avatar`}
                     className="w-full h-full object-contain"
                   />
@@ -295,7 +295,7 @@ export default function GDStatsTrackerPage() {
                 <div className="flex items-center justify-between">
                   <CardTitle className="text-lg flex items-center gap-2">
                     <img
-                      src="/icons/demon.png"
+                      src="/Icons/demon.png"
                       alt="Demon"
                       className="w-5 h-5 object-contain"
                     />
